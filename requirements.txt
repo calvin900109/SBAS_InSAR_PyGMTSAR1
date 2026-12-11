@@ -179,7 +179,7 @@ webencodings==0.6.1
 websocket-client==1.9.2
 widgetsnbextension==4.0.16
 xarray==2026.12.0
-xmltodict==1.0.6
+xmltodict==1.1.0
 xyzservices==2026.9.1
 zict==3.0.0
 zipp==4.1.2
