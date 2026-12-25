@@ -47,7 +47,7 @@ h5py==3.16.0
 httpcore==1.0.9
 httpx==0.29.0
 idna==3.22
-imageio==2.38.2
+imageio==2.39.0
 importlib_metadata==10.2.0
 ipykernel==7.4.0
 ipyleaflet==0.20.0
@@ -99,8 +99,8 @@ overrides==7.7.0
 packaging==26.4
 pandas==3.1.2
 pandocfilters==1.5.1
-panel==1.11.2
-param==2.5.0
+panel==1.12.0
+param==2.6.0
 parso==0.8.8
 partd==1.4.2
 patsy==1.0.3
@@ -114,7 +114,7 @@ prompt_toolkit==3.0.53
 psutil==7.2.2
 ptyprocess==0.7.0
 pure_eval==0.2.4
-pyarrow==26.0.1
+pyarrow==27.0.0
 pyarrow-hotfix==0.7
 pycparser==3.12
 Pygments==2.21.0
