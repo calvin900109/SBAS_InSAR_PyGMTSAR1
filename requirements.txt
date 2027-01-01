@@ -57,7 +57,7 @@ isoduration==20.11.0
 jedi==0.20.2
 Jinja2==3.1.6
 joblib==1.6.0
-json5==0.17.3
+json5==0.18.0
 jsonpointer==3.13
 jsonschema==4.26.0
 jsonschema-specifications==2025.9.1
@@ -94,7 +94,7 @@ nest-asyncio==1.6.0
 notebook==7.7.0
 notebook_shim==0.2.4
 numba==0.68.1
-numpy==2.5.5
+numpy==2.6.0
 overrides==7.7.0
 packaging==26.4
 pandas==3.1.2
